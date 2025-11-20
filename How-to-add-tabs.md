@@ -81,5 +81,5 @@ Here's the result:
 
 ### Notes
 - You can add the `icon` parameter to a `<TabItem>` to add an icon from [Starlight's built-in set](https://starlight.astro.build/reference/icons/#all-icons)
-- The `syncKey` parameter to the `<Tab>` component allows `<TabItem>` belonging to the same parent to be in sync **on the same page**
+- The `syncKey` parameter to the `<Tabs>` component allows `<TabItem>` belonging to the same parent to be in sync **on the same page**
 
